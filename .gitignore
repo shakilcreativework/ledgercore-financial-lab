@@ -1,0 +1,33 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# local data
+/data/*.db
+/data/*.db-wal
+/data/*.db-shm
+/data/*.sqlite
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.env*.local
+next-env.d.ts
+
+# Additional safety exclusions
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+/data/
+.private-ux/
+UX_Genius_Intelligence/
